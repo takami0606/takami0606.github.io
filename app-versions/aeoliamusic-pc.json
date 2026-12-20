@@ -4,10 +4,10 @@
   "platform": "windows",
   "channel": "normal",
   "latest": {
-    "version": "0.12.6",
-    "displayVersion": "0.12.6",
-    "buildId": "dotnet-mvid:494b6d10-d55a-4a08-96f5-d46dafa99dac",
-    "pageUrl": "https://github.com/takami0606/takami0606.github.io/releases/tag/aeolia-music-pc-v0.12.6",
+    "version": "0.12.82",
+    "displayVersion": "0.12.82",
+    "buildId": "dotnet-mvid:8fbaba37-37d0-42f1-bd45-6b796d31358d",
+    "pageUrl": "https://github.com/takami0606/takami0606.github.io/releases/tag/aeoria-current-20261220",
     "versionCode": null
   }
 }
