@@ -4,10 +4,10 @@
   "platform": "windows",
   "channel": "stable",
   "latest": {
-    "version": "0.2.2026.1117",
-    "displayVersion": "0.2.2026.1117",
-    "buildId": "dotnet-mvid:a55950c1-4aa4-4c75-b49f-0e05e263b92e",
-    "pageUrl": "https://github.com/takami0606/takami0606.github.io/releases/tag/aeolia-filer-v0.2.2026.1117",
+    "version": "0.2.2026.1227",
+    "displayVersion": "0.2.2026.1227",
+    "buildId": "dotnet-mvid:ee935d24-bdf6-4691-88f2-ab5e62cc0203",
+    "pageUrl": "https://github.com/takami0606/takami0606.github.io/releases/tag/aeoria-current-20261220",
     "versionCode": null
   }
 }
