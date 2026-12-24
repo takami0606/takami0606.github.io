@@ -4,9 +4,9 @@
   "platform": "windows",
   "channel": "stable",
   "latest": {
-    "version": "0.2.2026.1232",
-    "displayVersion": "0.2.2026.1232",
-    "buildId": "dotnet-mvid:fdbb0e31-d0e5-494c-a98b-7a41e6e7a343",
+    "version": "0.2.2026.1236",
+    "displayVersion": "0.2.2026.1236",
+    "buildId": "dotnet-mvid:6180b317-a383-4a65-98e8-9b14245980f0",
     "pageUrl": "https://github.com/takami0606/takami0606.github.io/releases/tag/aeoria-current-20261220",
     "versionCode": null
   }
