@@ -4,30 +4,30 @@
   "platform": "windows",
   "channel": "normal",
   "latest": {
-    "version": "0.2.8",
-    "displayVersion": "0.2.8",
-    "buildId": "dotnet-mvid:160e214c-60b8-44d0-83e4-7e583eb57027",
+    "version": "0.2.9",
+    "displayVersion": "0.2.9",
+    "buildId": "dotnet-mvid:5a9188a5-fcb5-4715-b515-f908b70063be",
     "pageUrl": "https://github.com/takami0606/takami0606.github.io/releases/tag/aeoria-current-20261220",
     "versionCode": null,
     "package": {
-      "url": "https://github.com/takami0606/takami0606.github.io/releases/download/aeoria-current-20261220/AeoriaExcelTabs-0.2.8-x86-update.zip",
-      "sha256": "7AA9F29DC9ECCBA95D06649797FA642A0464D4883F472E100A21EC510FA80C8F",
-      "bytes": 273852,
+      "url": "https://github.com/takami0606/takami0606.github.io/releases/download/aeoria-current-20261220/AeoriaExcelTabs-0.2.9-x86-update.zip",
+      "sha256": "7FCA8AB6FF8D256022C6C9E0E1C3650199FEACD336B278E214E87000B743467E",
+      "bytes": 277822,
       "files": [
         {
           "path": "Aeolia.Integrated.dll",
-          "sha256": "DE481A395F8F300D2C8843352C333728DC2470519282736365966A8FC7560E61",
-          "bytes": 125440
+          "sha256": "04B66BCE8EB0D2B1E332E5E5F118D766DD5237F41721E09D2BD58A0D12EC3E17",
+          "bytes": 124168
         },
         {
           "path": "Aeolia.Integrated.Native.dll",
-          "sha256": "EF24F9830D769BB322F4DEC8956BCF9313061294E38D23E7F6101CCB64598928",
-          "bytes": 238080
+          "sha256": "057AECDA5983E09D3C4C5EB778EE1BB5E29A143A4D00922599023813BB733469",
+          "bytes": 239880
         },
         {
           "path": "AeoriaOfficeUpdater.exe",
-          "sha256": "29AA05CDC87332123DE27EBC9615F6A7656A5510165B38EBD2FB538BB9ABCAB8",
-          "bytes": 209138
+          "sha256": "CB73712F864453CBB07860635543039B9C2EF2372AD7B80548605984F1D0DEB0",
+          "bytes": 210944
         }
       ]
     }
