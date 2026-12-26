@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "appId": "aeoriax-windows",
+  "platform": "windows",
+  "channel": "stable",
+  "latest": {
+    "version": "0.8.3",
+    "displayVersion": "0.8.3",
+    "buildId": "dotnet-mvid:97b6dac4-290b-41b1-bf66-11a733143072",
+    "versionCode": null,
+    "pageUrl": "https://github.com/takami0606/takami0606.github.io/releases/tag/aeoria-current-20261220"
+  }
+}
