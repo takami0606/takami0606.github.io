@@ -4,10 +4,42 @@
   "platform": "windows",
   "channel": "normal",
   "latest": {
-    "version": "0.12.96",
-    "displayVersion": "0.12.96",
-    "buildId": "dotnet-mvid:1bb778f9-e81b-41ad-878a-5d21d11e6bff",
+    "version": "0.12.97",
+    "displayVersion": "0.12.97",
+    "buildId": "dotnet-mvid:f655107a-c492-4ab0-83af-ad810d78288d",
     "pageUrl": "https://github.com/takami0606/takami0606.github.io/releases/tag/aeoria-current-20261220",
-    "versionCode": null
+    "versionCode": null,
+    "package": {
+      "url": "https://github.com/takami0606/takami0606.github.io/releases/download/aeoria-current-20261220/AeoriaMusic-0.12.97-win-x64.zip",
+      "sha256": "4F6623FCBDE964D8CD139057D55E2B1430296ABB416EBF53C0009F51351B3466",
+      "bytes": 1719801,
+      "files": [
+        {
+          "path": "AeoliaMusic.dll",
+          "sha256": "28AE8AC628363D3D246B5302C2A60024CCBD3B6DCAEAD18EEC6DE46453AC8AEF",
+          "bytes": 3677184
+        },
+        {
+          "path": "AeoliaMusic.deps.json",
+          "sha256": "B240DA9E7A353037818492E9635C0C02A750C0E7B9D3D3D8BEFF1575BF1CE56A",
+          "bytes": 482
+        },
+        {
+          "path": "AeoliaMusic.runtimeconfig.json",
+          "sha256": "89AD1EA5C9C20B6B266547EF27C0AE3840CAB5642D3C2AEDF06B7026245671DD",
+          "bytes": 515
+        },
+        {
+          "path": "AeoliaMusic.exe",
+          "sha256": "842E1CA9F25F34C2DAA90E3BB544BAA550394BF2D9F34755F5AD5F7BEE35EA3C",
+          "bytes": 273408
+        },
+        {
+          "path": "AeoriaUpdater.exe",
+          "sha256": "D1CDFCC27F61F000140A70A868B16033804193DE34EAC8582511848B0327E8CD",
+          "bytes": 210638
+        }
+      ]
+    }
   }
 }
