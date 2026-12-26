@@ -4,29 +4,29 @@
   "platform": "windows",
   "channel": "normal",
   "latest": {
-    "version": "8.6.4",
-    "displayVersion": "8.6.4",
-    "buildId": "dotnet-mvid:b3dd854d-5fb0-4b9c-97dc-87077ffa36bb",
+    "version": "8.6.5",
+    "displayVersion": "8.6.5",
+    "buildId": "dotnet-mvid:f0fc267d-614f-4353-bcf1-f25c44b55df5",
     "pageUrl": "https://github.com/takami0606/takami0606.github.io/releases/tag/aeoria-current-20261220",
     "versionCode": null,
     "package": {
-      "url": "https://github.com/takami0606/takami0606.github.io/releases/download/aeoria-current-20261220/AeoriaDock-8.6.4-win-x64.zip",
-      "sha256": "ECC2B32E0FE48E7A773F661407FF71E770F477A3C127AC59652ECF418264A5BA",
-      "bytes": 672942,
+      "url": "https://github.com/takami0606/takami0606.github.io/releases/download/aeoria-current-20261220/AeoriaDock-8.6.5-win-x64.zip",
+      "sha256": "C8F3BF1FC7C81ED882EC1FCDE3CC3C6953466220AA62EE1498955D8AB945672E",
+      "bytes": 678034,
       "files": [
         {
           "path": "AeoliaDock.exe",
-          "sha256": "3C6A5D9B9C7BB9F0DB0CE2C2DCF056DB78F9FC17AFBE9E7BD5BEFCD1F54BB34C",
-          "bytes": 287232
+          "sha256": "05EB30238D2CB406347F39C7113D0558B1612712620A035B1AF2425164D909C0",
+          "bytes": 289032
         },
         {
           "path": "AeoliaDock.dll",
-          "sha256": "55F0E9686561C3EF7A3549DCA01E0053E763030E5991E803ADC5EC80A28A7900",
-          "bytes": 521216
+          "sha256": "4871CE8A91B3209A83E1FCAD68EFD37A03C5A4A5141350101A92E28BB2C980E7",
+          "bytes": 523016
         },
         {
           "path": "AeoliaDock.deps.json",
-          "sha256": "E8CAC1D7C383DB113F26081DE876FE3A8689EB6F9142F5DF1DF463CF545AB9F6",
+          "sha256": "B75303F26C88ECD99F0CDA5D4277270AD811F290AB639C594BA0D5725BB8E897",
           "bytes": 475
         },
         {
@@ -36,8 +36,8 @@
         },
         {
           "path": "AeoriaUpdater.exe",
-          "sha256": "D1CDFCC27F61F000140A70A868B16033804193DE34EAC8582511848B0327E8CD",
-          "bytes": 210638
+          "sha256": "219601546B227AF30F9B95446F6CE476D71C7A716D322D477B116F67A4422A5F",
+          "bytes": 212440
         }
       ]
     }
