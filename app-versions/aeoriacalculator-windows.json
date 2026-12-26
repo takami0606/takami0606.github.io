@@ -4,20 +4,20 @@
   "platform": "windows",
   "channel": "stable",
   "latest": {
-    "version": "2026.12.26",
-    "displayVersion": "2026.12.26",
-    "buildId": "dotnet-mvid:3bdca22b-04d7-4c58-ab42-fd6dd86739c1",
+    "version": "2026.12.26.1",
+    "displayVersion": "2026.12.26.1",
+    "buildId": "dotnet-mvid:c6185834-acc7-4578-996a-8ee3ea53741b",
     "pageUrl": "https://github.com/takami0606/takami0606.github.io/releases/tag/aeoria-current-20261220",
     "versionCode": null,
     "package": {
-      "url": "https://github.com/takami0606/takami0606.github.io/releases/download/aeoria-current-20261220/AeoriaCalculator-2026.12.26-win-x64.zip",
-      "sha256": "30AF84D32C506A79495674A15A42FCDA238EB37C9710D427FE285C561FAB8F04",
-      "bytes": 859863,
+      "url": "https://github.com/takami0606/takami0606.github.io/releases/download/aeoria-current-20261220/AeoriaCalculator-2026.12.26.1-win-x64.zip",
+      "sha256": "63EECA0549E2502219FC664679043F35E332E85F0CDCC85E72F5BD4A18AEA7B4",
+      "bytes": 863330,
       "files": [
         {
           "path": "PortableCalculator.exe",
-          "sha256": "1A3267D9334589419301F4513CB49E07E40EC2FCFE2CA93063B1891D91854C4C",
-          "bytes": 366080
+          "sha256": "872FC06F082EAEC039AB1E44B085D20EEF032B79C7AF33E839D5C998E66C4FF0",
+          "bytes": 367880
         },
         {
           "path": "PortableCalculator.exe.config",
@@ -51,8 +51,8 @@
         },
         {
           "path": "AeoriaUpdater.exe",
-          "sha256": "D1CDFCC27F61F000140A70A868B16033804193DE34EAC8582511848B0327E8CD",
-          "bytes": 210638
+          "sha256": "219601546B227AF30F9B95446F6CE476D71C7A716D322D477B116F67A4422A5F",
+          "bytes": 212440
         }
       ]
     }
