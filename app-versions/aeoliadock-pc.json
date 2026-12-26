@@ -4,10 +4,42 @@
   "platform": "windows",
   "channel": "normal",
   "latest": {
-    "version": "8.6.2",
-    "displayVersion": "8.6.2",
-    "buildId": "dotnet-mvid:5c6003a9-b59c-4a86-b93e-7f24d87719f2",
+    "version": "8.6.4",
+    "displayVersion": "8.6.4",
+    "buildId": "dotnet-mvid:b3dd854d-5fb0-4b9c-97dc-87077ffa36bb",
     "pageUrl": "https://github.com/takami0606/takami0606.github.io/releases/tag/aeoria-current-20261220",
-    "versionCode": null
+    "versionCode": null,
+    "package": {
+      "url": "https://github.com/takami0606/takami0606.github.io/releases/download/aeoria-current-20261220/AeoriaDock-8.6.4-win-x64.zip",
+      "sha256": "ECC2B32E0FE48E7A773F661407FF71E770F477A3C127AC59652ECF418264A5BA",
+      "bytes": 672942,
+      "files": [
+        {
+          "path": "AeoliaDock.exe",
+          "sha256": "3C6A5D9B9C7BB9F0DB0CE2C2DCF056DB78F9FC17AFBE9E7BD5BEFCD1F54BB34C",
+          "bytes": 287232
+        },
+        {
+          "path": "AeoliaDock.dll",
+          "sha256": "55F0E9686561C3EF7A3549DCA01E0053E763030E5991E803ADC5EC80A28A7900",
+          "bytes": 521216
+        },
+        {
+          "path": "AeoliaDock.deps.json",
+          "sha256": "E8CAC1D7C383DB113F26081DE876FE3A8689EB6F9142F5DF1DF463CF545AB9F6",
+          "bytes": 475
+        },
+        {
+          "path": "AeoliaDock.runtimeconfig.json",
+          "sha256": "05917B409D59AF31BC8D3021BC06302A0C21C7D05B449603D6CC9F0301A2B66C",
+          "bytes": 516
+        },
+        {
+          "path": "AeoriaUpdater.exe",
+          "sha256": "D1CDFCC27F61F000140A70A868B16033804193DE34EAC8582511848B0327E8CD",
+          "bytes": 210638
+        }
+      ]
+    }
   }
 }
