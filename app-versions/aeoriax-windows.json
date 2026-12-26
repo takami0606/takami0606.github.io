@@ -4,10 +4,55 @@
   "platform": "windows",
   "channel": "stable",
   "latest": {
-    "version": "0.8.3",
-    "displayVersion": "0.8.3",
-    "buildId": "dotnet-mvid:97b6dac4-290b-41b1-bf66-11a733143072",
+    "version": "0.8.4",
+    "displayVersion": "0.8.4",
+    "buildId": "dotnet-mvid:007225b1-15bd-42be-8ec1-083d61e32f8b",
     "versionCode": null,
-    "pageUrl": "https://github.com/takami0606/takami0606.github.io/releases/tag/aeoria-current-20261220"
+    "pageUrl": "https://github.com/takami0606/takami0606.github.io/releases/tag/aeoria-current-20261220",
+    "package": {
+      "url": "https://github.com/takami0606/takami0606.github.io/releases/download/aeoria-current-20261220/AeoriaX-0.8.4-delta-from-0.8.3-win-x64.zip",
+      "sha256": "388C0C9A9F73A9820267F4C74218BF98B09BEEA963103974DB20740F43270F35",
+      "bytes": 108119099,
+      "baseBuildId": "dotnet-mvid:97b6dac4-290b-41b1-bf66-11a733143072",
+      "baseBackendSha256": "61137F59B2A3D2CAFF37367F4547901C87868649A43BC3A9EF124DD23B9E7E27",
+      "dependencyDigest": "51F9D9971D096C075ED8633182E65F81D2FC1DE5203DC43747D646F6D3D5C53C",
+      "files": [
+        {
+          "path": "AEROLIA-X.Desktop.exe",
+          "sha256": "64946E5DA9595D617B3A560F4630C04CD6CA365821E1C6D7B9E0A4DEBA85D467",
+          "bytes": 274184
+        },
+        {
+          "path": "AEROLIA-X.Desktop.dll",
+          "sha256": "88974569669E9136C0890E8AAA149590EE2D9D4E4B1DEC71C78CF104ABB4ECF9",
+          "bytes": 307464
+        },
+        {
+          "path": "AEROLIA-X.Desktop.deps.json",
+          "sha256": "B714F6271D5AB8D4BF360738CB75FEBE529337912A660B14672586D8F6EFEBA1",
+          "bytes": 36688
+        },
+        {
+          "path": "AEROLIA-X.Desktop.runtimeconfig.json",
+          "sha256": "324FC9E3AE4156AB13338E853A53D608EA7C1B39DCF876EFE115A4A0FB43A4E4",
+          "bytes": 526
+        },
+        {
+          "path": "AEROLIA-X.Desktop.pdb",
+          "sha256": "D50FCCE5DB99BCF1795905F9B1203AA46128A4D6105B94B32432EB6BFA08D44C",
+          "bytes": 25492
+        },
+        {
+          "path": "AEROLIA-X.exe",
+          "sha256": "F50626A1383A8BE6C86E8F17A903A78CA898619F4C696E6CAA32CAA1F2E077D5",
+          "bytes": 100857824
+        },
+        {
+          "path": "AeoriaXUpdater.exe",
+          "sha256": "E30138B39195247E57261237742AB9FDCFA19F952DAD9C26EAC8D296D7B36BBB",
+          "bytes": 67950224
+        }
+      ]
+    }
   }
 }
