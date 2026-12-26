@@ -4,29 +4,29 @@
   "platform": "windows",
   "channel": "normal",
   "latest": {
-    "version": "0.16.0",
-    "displayVersion": "0.16.0",
-    "buildId": "dotnet-mvid:0cc8df27-d727-4d25-87ed-a3a632104fb8",
+    "version": "0.16.1",
+    "displayVersion": "0.16.1",
+    "buildId": "dotnet-mvid:6bdbc8e0-59f4-4879-a47e-dab7a11f66d2",
     "pageUrl": "https://github.com/takami0606/takami0606.github.io/releases/tag/aeoria-current-20261220",
     "versionCode": null,
     "package": {
-      "url": "https://github.com/takami0606/takami0606.github.io/releases/download/aeoria-current-20261220/AeoriaSidebar-0.16.0-win-x64-update.zip",
-      "sha256": "12300EA5F45EE6B6F4F94C4D1466FFCC75C2BBC230E8DA46E5A630340318F202",
-      "bytes": 797363,
+      "url": "https://github.com/takami0606/takami0606.github.io/releases/download/aeoria-current-20261220/AeoriaSidebar-0.16.1-win-x64-update.zip",
+      "sha256": "5B42481AB1758C7965AC77BD3BDE443C12F4DA80603261766F24656E19BD280F",
+      "bytes": 802529,
       "files": [
         {
           "path": "AeoliaSidebar.exe",
-          "sha256": "9D751E01618438351FC9111C05B5A0789FCE43D4A5D56CB7BCB873BC28665F7E",
-          "bytes": 269824
+          "sha256": "05C878C3FEF0BA81F2C9B48A1B9231BEC8042681CE5159B9F1FAABD01845D1D7",
+          "bytes": 271624
         },
         {
           "path": "AeoliaSidebar.dll",
-          "sha256": "69D95E1E00CDE73CB2E8E6A717E1CDB4BD19C593A5A8304833B898FCE71FEAFC",
-          "bytes": 933888
+          "sha256": "E32D3659FBDD23DFEEE67CB4CA4D9993A94D86140FC1381F0A65887CFCCEEAAF",
+          "bytes": 935688
         },
         {
           "path": "AeoliaSidebar.deps.json",
-          "sha256": "641538B469383A2602900FD92221ADAF755EA903CFE0EDECFCAB8AF7693C67E0",
+          "sha256": "14759F3C0BB43840B942797F9D0FCCCC2CA392732594DBE144D88F805C253C54",
           "bytes": 7880
         },
         {
@@ -36,11 +36,11 @@
         },
         {
           "path": "AeoriaUpdater.exe",
-          "sha256": "D1CDFCC27F61F000140A70A868B16033804193DE34EAC8582511848B0327E8CD",
-          "bytes": 210638
+          "sha256": "219601546B227AF30F9B95446F6CE476D71C7A716D322D477B116F67A4422A5F",
+          "bytes": 212440
         }
       ],
-      "baseBuildId": "dotnet-mvid:93f429cc-af63-4d16-91f9-d61b5fd561bf"
+      "baseBuildId": "dotnet-mvid:0cc8df27-d727-4d25-87ed-a3a632104fb8"
     }
   }
 }
