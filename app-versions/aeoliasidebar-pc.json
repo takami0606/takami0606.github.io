@@ -4,10 +4,43 @@
   "platform": "windows",
   "channel": "normal",
   "latest": {
-    "version": "0.14.0",
-    "displayVersion": "0.14.0",
-    "buildId": "dotnet-mvid:0447df84-aa66-4756-873f-7b4708d8dc7f",
-    "pageUrl": "https://github.com/takami0606/takami0606.github.io/releases/tag/aeolia-sidebar-v0.14.0",
-    "versionCode": null
+    "version": "0.16.0",
+    "displayVersion": "0.16.0",
+    "buildId": "dotnet-mvid:0cc8df27-d727-4d25-87ed-a3a632104fb8",
+    "pageUrl": "https://github.com/takami0606/takami0606.github.io/releases/tag/aeoria-current-20261220",
+    "versionCode": null,
+    "package": {
+      "url": "https://github.com/takami0606/takami0606.github.io/releases/download/aeoria-current-20261220/AeoriaSidebar-0.16.0-win-x64-update.zip",
+      "sha256": "12300EA5F45EE6B6F4F94C4D1466FFCC75C2BBC230E8DA46E5A630340318F202",
+      "bytes": 797363,
+      "files": [
+        {
+          "path": "AeoliaSidebar.exe",
+          "sha256": "9D751E01618438351FC9111C05B5A0789FCE43D4A5D56CB7BCB873BC28665F7E",
+          "bytes": 269824
+        },
+        {
+          "path": "AeoliaSidebar.dll",
+          "sha256": "69D95E1E00CDE73CB2E8E6A717E1CDB4BD19C593A5A8304833B898FCE71FEAFC",
+          "bytes": 933888
+        },
+        {
+          "path": "AeoliaSidebar.deps.json",
+          "sha256": "641538B469383A2602900FD92221ADAF755EA903CFE0EDECFCAB8AF7693C67E0",
+          "bytes": 7880
+        },
+        {
+          "path": "AeoliaSidebar.runtimeconfig.json",
+          "sha256": "89AD1EA5C9C20B6B266547EF27C0AE3840CAB5642D3C2AEDF06B7026245671DD",
+          "bytes": 515
+        },
+        {
+          "path": "AeoriaUpdater.exe",
+          "sha256": "D1CDFCC27F61F000140A70A868B16033804193DE34EAC8582511848B0327E8CD",
+          "bytes": 210638
+        }
+      ],
+      "baseBuildId": "dotnet-mvid:93f429cc-af63-4d16-91f9-d61b5fd561bf"
+    }
   }
 }
