@@ -4,29 +4,29 @@
   "platform": "windows",
   "channel": "stable",
   "latest": {
-    "version": "0.2.2",
-    "displayVersion": "0.2.2",
-    "buildId": "dotnet-mvid:964d0f5d-07ac-4ced-a5b9-6774279dc10b",
+    "version": "0.2.3",
+    "displayVersion": "0.2.3",
+    "buildId": "dotnet-mvid:3770cde0-06a5-41f5-87d5-01649c5d4c40",
     "pageUrl": "https://github.com/takami0606/takami0606.github.io/releases/tag/aeoria-current-20261220",
     "versionCode": null,
     "package": {
-      "url": "https://github.com/takami0606/takami0606.github.io/releases/download/aeoria-current-20261220/AeoriaPDF-0.2.2-win-x64-update.zip",
-      "sha256": "C3874F07629A5813FF011F9A8EB423744AD472C0E1654EFD1A30718E5DCFAE3C",
-      "bytes": 661141,
+      "url": "https://github.com/takami0606/takami0606.github.io/releases/download/aeoria-current-20261220/AeoriaPDF-0.2.3-win-x64-update.zip",
+      "sha256": "D95A7085F93A9D093D2DAE3A3EE4181DA960114DC7EB528FFE30FF8D9604FB15",
+      "bytes": 666195,
       "files": [
         {
           "path": "PdfWorkbench.exe",
-          "sha256": "8FAD9F2C91FD20F2E59DA87274AEDE212CCA2ED0F1B3379F1069BD8FE93FEDFA",
-          "bytes": 287744
+          "sha256": "0AA2BEDEEDD66B9A5D2AE42BB03A6BF31CFDBCD90DEDF214EF2FC43052B5E474",
+          "bytes": 289544
         },
         {
           "path": "PdfWorkbench.dll",
-          "sha256": "6A203A6712EA8CCB6FD7A61EDEBFAC472A4F79BFE958A2EDACD0C881AFEE2D07",
-          "bytes": 508416
+          "sha256": "4ED9ADB854007CC457DFF593978B9EC0D74B527965FB8AE29433D6A6F5458D9C",
+          "bytes": 510216
         },
         {
           "path": "PdfWorkbench.deps.json",
-          "sha256": "FA9DF6AD265D80A4698352E1BE1CF8D0FD08CD642E6AA7604EC2DC460A5E8C06",
+          "sha256": "4CD6F627FF4522B10EDFA464BECD3DF476B1D22FCAB20EE6B8EC84DF24599608",
           "bytes": 41134
         },
         {
@@ -36,11 +36,11 @@
         },
         {
           "path": "AeoriaUpdater.exe",
-          "sha256": "D1CDFCC27F61F000140A70A868B16033804193DE34EAC8582511848B0327E8CD",
-          "bytes": 210638
+          "sha256": "219601546B227AF30F9B95446F6CE476D71C7A716D322D477B116F67A4422A5F",
+          "bytes": 212440
         }
       ],
-      "baseBuildId": "dotnet-mvid:2ca9cc3d-5228-4c3d-861c-d77d834dcedf"
+      "baseBuildId": "dotnet-mvid:964d0f5d-07ac-4ced-a5b9-6774279dc10b"
     }
   }
 }
