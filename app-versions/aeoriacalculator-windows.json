@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "appId": "aeoriacalculator-windows",
+  "platform": "windows",
+  "channel": "stable",
+  "latest": {
+    "version": "2026.12.26",
+    "displayVersion": "2026.12.26",
+    "buildId": "dotnet-mvid:3bdca22b-04d7-4c58-ab42-fd6dd86739c1",
+    "pageUrl": "https://github.com/takami0606/takami0606.github.io/releases/tag/aeoria-current-20261220",
+    "versionCode": null,
+    "package": {
+      "url": "https://github.com/takami0606/takami0606.github.io/releases/download/aeoria-current-20261220/AeoriaCalculator-2026.12.26-win-x64.zip",
+      "sha256": "30AF84D32C506A79495674A15A42FCDA238EB37C9710D427FE285C561FAB8F04",
+      "bytes": 859863,
+      "files": [
+        {
+          "path": "PortableCalculator.exe",
+          "sha256": "1A3267D9334589419301F4513CB49E07E40EC2FCFE2CA93063B1891D91854C4C",
+          "bytes": 366080
+        },
+        {
+          "path": "PortableCalculator.exe.config",
+          "sha256": "4F088A62297160C870FAA3E293327F2641A47A8EC4F28CDA527230E516A4F187",
+          "bytes": 158
+        },
+        {
+          "path": "CalculatorEngine.dll",
+          "sha256": "71FF80EE941F3451A7F96B82DC0359DF254B14B3A9083B9A3F448AE41D5A8380",
+          "bytes": 660992
+        },
+        {
+          "path": "Calculator.ico",
+          "sha256": "A273DB8AB40039E265B7ECD2E7DBDCB7C384B7C79A70C63CC822FA612CDB7A10",
+          "bytes": 121359
+        },
+        {
+          "path": "Resources.xml",
+          "sha256": "8A5079C1AFEEDF32E84352C815241DE6433AEACE1A9EEA76935086115CFBE8C4",
+          "bytes": 239304
+        },
+        {
+          "path": "LICENSE-Microsoft.txt",
+          "sha256": "5D177F23ECFEB0EA8E050B6A5A16355E1AE9A0B286436CA8F83ED08B3795BE6B",
+          "bytes": 1116
+        },
+        {
+          "path": "NOTICE-Microsoft.txt",
+          "sha256": "F4705DD4F36D2500E3CDFF3072DFE07636A3E69BFF53C602A5B4526ED80D5A8E",
+          "bytes": 1811
+        },
+        {
+          "path": "AeoriaUpdater.exe",
+          "sha256": "D1CDFCC27F61F000140A70A868B16033804193DE34EAC8582511848B0327E8CD",
+          "bytes": 210638
+        }
+      ]
+    }
+  }
+}
