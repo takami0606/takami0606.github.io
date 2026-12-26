@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "appId": "aeoriaexcelpalette-x86",
+  "platform": "windows",
+  "channel": "stable",
+  "latest": {
+    "version": "0.1.1",
+    "displayVersion": "0.1.1",
+    "buildId": "sha256:9D817FA5229A8281AF8BC713E8EE66DA904841A28DB68F85967C6EC0413D7669",
+    "pageUrl": "https://github.com/takami0606/takami0606.github.io/releases/tag/aeoria-current-20261220",
+    "versionCode": null,
+    "package": {
+      "url": "https://github.com/takami0606/takami0606.github.io/releases/download/aeoria-current-20261220/AeoriaExcelPalette-0.1.1-x86-update.zip",
+      "sha256": "7B7AC6023B6065B59EA758930D90D89FB7C5CDEB62DDEBCD6E5909D64472A7F9",
+      "bytes": 494958,
+      "files": [
+        {
+          "path": "AeoriaExcelPalette.xll",
+          "sha256": "9D817FA5229A8281AF8BC713E8EE66DA904841A28DB68F85967C6EC0413D7669",
+          "bytes": 752640
+        },
+        {
+          "path": "AeoriaPaletteUpdater.exe",
+          "sha256": "FCDB1BD325EFF3E780FE8D686EB7530C5DFA37C63A85AEBBB535A616A2D20DFB",
+          "bytes": 209144
+        }
+      ]
+    }
+  }
+}
