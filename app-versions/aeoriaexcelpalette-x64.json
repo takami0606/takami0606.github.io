@@ -4,25 +4,25 @@
   "platform": "windows",
   "channel": "stable",
   "latest": {
-    "version": "0.1.1",
-    "displayVersion": "0.1.1",
-    "buildId": "sha256:11840AA9C10FA9CB6BD49E668B2A7E0180E60EB40917E576C2FBC94D2A79C03F",
+    "version": "0.1.2",
+    "displayVersion": "0.1.2",
+    "buildId": "sha256:AEBB90AED59866F462D1460AB8D27E8BEF852588D4BA13E4C825FD0111A9F9A6",
     "pageUrl": "https://github.com/takami0606/takami0606.github.io/releases/tag/aeoria-current-20261220",
     "versionCode": null,
     "package": {
-      "url": "https://github.com/takami0606/takami0606.github.io/releases/download/aeoria-current-20261220/AeoriaExcelPalette-0.1.1-x64-update.zip",
-      "sha256": "7F2CE6E320AD5D04A40276D49EFED43B45A1D45B9910D4E8DA65A99E23E0E7D9",
-      "bytes": 509685,
+      "url": "https://github.com/takami0606/takami0606.github.io/releases/download/aeoria-current-20261220/AeoriaExcelPalette-0.1.2-x64-update.zip",
+      "sha256": "9938F5FEB7402D31A8E9190F1B08AABED37BA735DFDD7ED48EE17EFD1A0F25EE",
+      "bytes": 514238,
       "files": [
         {
           "path": "AeoriaExcelPalette.xll",
-          "sha256": "11840AA9C10FA9CB6BD49E668B2A7E0180E60EB40917E576C2FBC94D2A79C03F",
-          "bytes": 678400
+          "sha256": "AEBB90AED59866F462D1460AB8D27E8BEF852588D4BA13E4C825FD0111A9F9A6",
+          "bytes": 680200
         },
         {
           "path": "AeoriaPaletteUpdater.exe",
-          "sha256": "FCDB1BD325EFF3E780FE8D686EB7530C5DFA37C63A85AEBBB535A616A2D20DFB",
-          "bytes": 209144
+          "sha256": "650F6D464525EAC2699F053AF3B0A5235EFEA3DA7C744C9BD10DEB7645A73838",
+          "bytes": 210944
         }
       ]
     }
