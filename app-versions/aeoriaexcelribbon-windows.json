@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "appId": "aeoriaexcelribbon-windows",
+  "platform": "windows",
+  "channel": "stable",
+  "latest": {
+    "version": "0.1.3",
+    "displayVersion": "0.1.3",
+    "buildId": "dotnet-mvid:9ccb6eaf-8876-4535-b33a-3de160ea097d",
+    "pageUrl": "https://github.com/takami0606/takami0606.github.io/releases/tag/aeoria-current-20261220",
+    "versionCode": null,
+    "package": {
+      "url": "https://github.com/takami0606/takami0606.github.io/releases/download/aeoria-current-20261220/AeoriaExcelRibbon-0.1.3-win.zip",
+      "sha256": "C86314D7EFD041911B9D3C543339F21E56ACB71B82585F67F3D208EA0F6BCD46",
+      "bytes": 197032,
+      "files": [
+        {
+          "path": "AeoriaExcelRibbon.exe",
+          "sha256": "125C26DBF2E5AAB0E788397DFEED6AA40582C09461F88CBD7D94430023B63D3D",
+          "bytes": 85504
+        },
+        {
+          "path": "commands.tsv",
+          "sha256": "3267317107633146872434E818105E12FE7B45E1241AFF096EC2B1A4431A052B",
+          "bytes": 515353
+        },
+        {
+          "path": "LICENSE-Microsoft.txt",
+          "sha256": "DEA9265341829002E2C23A7372393EB2ED6E26085FB623F38A4BA0AF833F30A6",
+          "bytes": 1183
+        },
+        {
+          "path": "AeoriaUpdater.exe",
+          "sha256": "D1CDFCC27F61F000140A70A868B16033804193DE34EAC8582511848B0327E8CD",
+          "bytes": 210638
+        }
+      ]
+    }
+  }
+}
