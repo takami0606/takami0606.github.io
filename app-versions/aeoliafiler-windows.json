@@ -4,10 +4,47 @@
   "platform": "windows",
   "channel": "stable",
   "latest": {
-    "version": "0.2.2026.1236",
-    "displayVersion": "0.2.2026.1236",
-    "buildId": "dotnet-mvid:6180b317-a383-4a65-98e8-9b14245980f0",
+    "version": "0.2.2026.1238",
+    "displayVersion": "0.2.2026.1238",
+    "buildId": "dotnet-mvid:3e50a07f-0a27-440a-a01b-4ad0a8ff70bd",
     "pageUrl": "https://github.com/takami0606/takami0606.github.io/releases/tag/aeoria-current-20261220",
-    "versionCode": null
+    "versionCode": null,
+    "package": {
+      "url": "https://github.com/takami0606/takami0606.github.io/releases/download/aeoria-current-20261220/AeoriaFiler-0.2.2026.1238-win-x64.zip",
+      "sha256": "974BAB42009F54CA955CD3740F4E097344F7DBA6F04F0935DF7A34F6F11312B1",
+      "bytes": 1022176,
+      "files": [
+        {
+          "path": "AeoliaFiler.exe",
+          "sha256": "829D86AEAF73F8EBFEE020CA940CF053CFC293C2AD52B09A02B3F2A9E4AF6404",
+          "bytes": 277504
+        },
+        {
+          "path": "AeoliaFiler.dll",
+          "sha256": "CCA83907876B26C3C2FC9C4EE026CBCCA4454C60A85AF678BE8BF38173433489",
+          "bytes": 1527808
+        },
+        {
+          "path": "AeoliaFiler.deps.json",
+          "sha256": "E464FE21476CCE8A54AC9CA3867E5279B413F7D03E34B99669B6228C3DBB8E7F",
+          "bytes": 494
+        },
+        {
+          "path": "AeoliaFiler.runtimeconfig.json",
+          "sha256": "05917B409D59AF31BC8D3021BC06302A0C21C7D05B449603D6CC9F0301A2B66C",
+          "bytes": 516
+        },
+        {
+          "path": "AeoliaFiler.ShellMenu.exe",
+          "sha256": "C0BB741A439A053AE3F0242F84FC34133314F81A7E567669A9EBEDB9540C3862",
+          "bytes": 31232
+        },
+        {
+          "path": "AeoriaUpdater.exe",
+          "sha256": "D1CDFCC27F61F000140A70A868B16033804193DE34EAC8582511848B0327E8CD",
+          "bytes": 210638
+        }
+      ]
+    }
   }
 }
