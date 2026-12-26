@@ -4,20 +4,20 @@
   "platform": "windows",
   "channel": "stable",
   "latest": {
-    "version": "0.1.3",
-    "displayVersion": "0.1.3",
-    "buildId": "dotnet-mvid:9ccb6eaf-8876-4535-b33a-3de160ea097d",
+    "version": "0.1.4",
+    "displayVersion": "0.1.4",
+    "buildId": "dotnet-mvid:5f785ed9-9ff9-4ef4-97af-1ddd830299e6",
     "pageUrl": "https://github.com/takami0606/takami0606.github.io/releases/tag/aeoria-current-20261220",
     "versionCode": null,
     "package": {
-      "url": "https://github.com/takami0606/takami0606.github.io/releases/download/aeoria-current-20261220/AeoriaExcelRibbon-0.1.3-win.zip",
-      "sha256": "C86314D7EFD041911B9D3C543339F21E56ACB71B82585F67F3D208EA0F6BCD46",
-      "bytes": 197032,
+      "url": "https://github.com/takami0606/takami0606.github.io/releases/download/aeoria-current-20261220/AeoriaExcelRibbon-0.1.4-win.zip",
+      "sha256": "3448A0603EE31952A20CCCF0E5B3854F44FC7F7AA530B10F17D36AF8C5FF1E75",
+      "bytes": 199247,
       "files": [
         {
           "path": "AeoriaExcelRibbon.exe",
-          "sha256": "125C26DBF2E5AAB0E788397DFEED6AA40582C09461F88CBD7D94430023B63D3D",
-          "bytes": 85504
+          "sha256": "E0F3C4D7C701FA6C0C59E338B65ED8EE54CDEDC28405670428D58B27529A64DD",
+          "bytes": 84744
         },
         {
           "path": "commands.tsv",
@@ -31,8 +31,8 @@
         },
         {
           "path": "AeoriaUpdater.exe",
-          "sha256": "D1CDFCC27F61F000140A70A868B16033804193DE34EAC8582511848B0327E8CD",
-          "bytes": 210638
+          "sha256": "219601546B227AF30F9B95446F6CE476D71C7A716D322D477B116F67A4422A5F",
+          "bytes": 212440
         }
       ]
     }
