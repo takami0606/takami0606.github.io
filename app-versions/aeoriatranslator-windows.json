@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "appId": "aeoriatranslator-windows",
+  "platform": "windows",
+  "channel": "normal",
+  "latest": {
+    "version": "0.3.6",
+    "displayVersion": "0.3.6",
+    "versionCode": null,
+    "buildId": "software-sha256:8df0d3e271388a5a638fb32682f56106b5fd9093ecc1058e275f2c8588fb2e87",
+    "pageUrl": "https://takami0606.github.io/",
+    "package": {
+      "url": "https://github.com/takami0606/takami0606.github.io/releases/download/aeoria-current-20261220/AEOLIA-Translator-software-0.3.6.zip",
+      "sha256": "8df0d3e271388a5a638fb32682f56106b5fd9093ecc1058e275f2c8588fb2e87",
+      "bytes": 60737
+    }
+  }
+}
